@@ -1,0 +1,400 @@
+    unexpected end of JSON input
+    Tphases=pr=0 end=9
+14:26:50 #105639 run b105639-8e98e2f039da.3: worker failed before a decision, retained for retry
+14:27:02 #103733 run b103733-419d59bc6a82.3: 30s  Tphases=pr=0 refs=28 decide=29 lint=29 end=30exit 0 REJECTED
+without a comment
+14:27:02 #105945 run b105945-cd588719e121.3: 20s  Tphases=pr=0 refs=19 decide=19 lint=19 end=20exit 0 
+14:27:07 #106217 run b106217-cec306ab3ea5.3: 24s  Tphases=pr=0 refs=10 decide=10 lintprep=12 indexed=13 lint=14 end=24exit 0 REJECTED
+14:27:09 #104834 run b104834-30e41d65f57e.3: 36s  Tphases=pr=0 refs=19 decide=20 lint=20 end=36exit 0 REJECTED
+14:27:10 #157362 run 46438857393.1: 29s  Tphases=pr=0 refs=18 decide=19 lint=19 end=29exit 0 REJECTED
+14:27:13 #105471 run b105471-bf33175ef3c6.3: 39s  Tphases=pr=0 refs=27 decide=28 lint=28 end=39exit 0 REJECTED
+14:27:13 #104076 run b104076-6fb945d685bd.3: 41s  Tphases=pr=0 refs=32 decide=33 lint=33 end=40exit 0 REJECTED
+14:27:13 #105875 run b105875-f242b17c4db6.3: 31s  Tphases=pr=0 refs=18 decide=19 lintprep=22 indexed=23 lint=25 end=31exit 0 REJECTED
+14:27:16 #105940 run b105940-017d9887b4f3.3: 34s  Tphases=pr=0 refs=18 decide=18 lintprep=21 indexed=21 lint=26 end=34exit 0 REJECTED
+14:27:19 #104019 run b104019-e3a0198c780e.3: 47s  Tphases=pr=0 refs=34 decide=35 lint=35 end=47exit 0 REJECTED
+14:27:20 #105253 run b105253-480fc028dfd4.3: 47s  Tphases=pr=0 refs=26 decide=27 lintprep=30 indexed=30 lint=37 end=47exit 0 REJECTED
+14:27:27 #107281 run b107281-38f97b0d5625.3: 10s  Tphases=pr=0 refs=5 decide=6 lint=6 end=10exit 0 REJECTED
+14:27:29 #106501 run b106501-f65fd29d8816.3: 13s  Tphases=pr=0 refs=6 decide=7 lint=7 end=13exit 0 REJECTED
+14:27:30 #104038 run b104038-c18287c0356b.3: 58s  Tphases=pr=0 refs=51 decide=53 lint=53 end=58exit 0 REJECTED
+14:27:34 #103961 run b103961-2662352ef7ea.3: 62s  Tphases=pr=0 refs=55 decide=56 lint=56 end=62exit 0 REJECTED
+14:27:35 #106484 run b106484-52f3c847b881.3: 19s  Tphases=pr=0 refs=7 decide=7 lintprep=11 indexed=11 lint=15 end=19exit 0 REJECTED
+14:27:41 #107398 run b107398-33816c0ff805.3: 21s  Tphases=pr=0 refs=8 decide=15 lint=15 end=21exit 0 REJECTED
+14:27:43 #96309 row b96309-b4274bf5749f.3: head already given, saved batch row acknowledged
+14:27:43 #81694 run b81694-ae95c5c137eb.3: 0s  Tphases=pr=0 end=0exit 1 
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=0
+14:27:44 #81694 run b81694-ae95c5c137eb.3: worker failed before a decision, retained for retry
+14:27:52 #101980 run b101980-377a97c05932.3: 178s group commit: 26 merges fetch=10.464088618s build=4.027552476s push=17.546178505s builder=group slot=31 requests=29 Tphases=pr=0 refs=9 decide=9 lintprep=12 indexed=13 lint=13 orderstart=13 orderunknown=20 premerge=20 merged=177 end=178exit 0 merged by git
+14:27:52 #102124 run b102124-4a8e3a03c4b6.3: 159s  Tphases=pr=0 refs=10 decide=10 lintprep=12 indexed=12 lint=12 orderstart=12 orderunknown=14 premerge=14 merged=158 end=159exit 0 merged by git
+14:27:53 #102184 run b102184-c1247eac5c5c.3: 150s  Tphases=pr=0 refs=5 decide=5 lintprep=8 indexed=8 lint=8 orderstart=8 orderunknown=16 premerge=16 merged=148 end=149exit 0 merged by git
+14:27:53 #102809 run b102809-2a90aa9a087e.3: 117s  Tphases=pr=0 refs=12 decide=12 lintprep=16 indexed=17 lint=17 orderstart=17 orderunknown=24 premerge=24 merged=115 end=117exit 0 merged by git
+14:27:53 #103503 run b103503-157ba63fad57.3: 114s  Tphases=pr=0 refs=11 decide=11 lintprep=15 indexed=17 lint=20 orderstart=20 orderunknown=27 premerge=27 end=114exit 0 already on main
+14:27:53 #102640 run b102640-f903384ac6ca.3: 118s  Tphases=pr=0 refs=11 decide=12 lintprep=19 indexed=20 lint=20 orderstart=20 orderclear=20 premerge=20 merged=116 end=118exit 0 merged by git
+14:27:53 #103762 run b103762-096c1f3407d9.3: 81s  Tphases=pr=0 refs=28 decide=29 lintprep=32 indexed=33 lint=35 orderstart=35 orderclear=35 premerge=35 end=81exit 0 already on main
+14:27:53 #103838 run b103838-b3cf57994414.3: 81s  Tphases=pr=0 refs=32 decide=33 lintprep=34 indexed=35 lint=35 orderstart=35 orderclear=35 premerge=35 merged=79 end=81exit 0 merged by git
+14:27:53 #103825 run b103825-303a0cc93a9f.3: 81s  Tphases=pr=0 refs=33 decide=34 lintprep=38 indexed=38 lint=38 orderstart=38 orderclear=38 premerge=38 merged=79 end=81exit 0 merged by git
+14:27:53 #103951 run b103951-3b22a22dc344.3: 81s  Tphases=pr=0 refs=32 decide=33 lintprep=35 indexed=35 lint=35 orderstart=35 orderclear=35 premerge=35 merged=79 end=81exit 0 merged by git
+14:27:53 #103399 run b103399-736a527ea09f.3: 114s  Tphases=pr=0 refs=11 decide=11 lintprep=17 indexed=18 lint=18 orderstart=18 orderunknown=27 premerge=27 merged=112 end=114exit 0 merged by git
+14:27:53 #102593 run b102593-538fd62e4ca0.3: 118s  Tphases=pr=0 refs=11 decide=11 lintprep=14 indexed=15 lint=15 orderstart=15 orderclear=15 premerge=15 merged=116 end=118exit 0 merged by git
+14:27:53 #102114 run b102114-8953eeaf7356.3: 160s  Tphases=pr=0 refs=13 decide=13 lintprep=16 indexed=17 lint=25 orderstart=25 orderclear=25 premerge=25 merged=158 end=160exit 0 merged by git
+14:27:53 #103683 run b103683-46429cd67a97.3: 81s  Tphases=pr=0 refs=33 decide=33 lintprep=36 indexed=37 lint=39 orderstart=39 orderclear=39 premerge=39 end=81exit 0 already on main
+14:27:53 #103504 run b103504-120e734a4411.3: 114s  Tphases=pr=0 refs=20 decide=20 lintprep=23 indexed=23 lint=23 orderstart=23 orderunknown=27 premerge=27 merged=112 end=114exit 0 merged by git
+14:27:54 #102692 run b102692-50c2bcf98e2e.3: 118s  Tphases=pr=0 refs=11 decide=11 lintprep=17 indexed=19 lint=19 orderstart=19 orderclear=19 premerge=19 merged=116 end=118exit 0 merged by git
+14:27:54 #103586 run b103586-97b4848e2673.3: 81s  Tphases=pr=0 refs=32 decide=32 lintprep=36 indexed=36 lint=36 orderstart=36 orderclear=36 premerge=36 merged=79 end=81exit 0 merged by git
+14:27:54 #103359 run b103359-b713b7df14d6.3: 116s  Tphases=pr=0 refs=13 decide=13 lintprep=18 indexed=20 lint=30 orderstart=30 orderclear=30 premerge=30 merged=112 end=114exit 0 merged by git
+14:27:54 #103126 run b103126-e271a0d78753.3: 117s  Tphases=pr=0 refs=25 decide=25 lintprep=27 indexed=27 lint=27 orderstart=27 orderunknown=29 premerge=29 merged=114 end=116exit 0 merged by git
+14:27:54 #103131 run b103131-b7f950121a5e.3: 117s  Tphases=pr=0 refs=14 decide=15 lintprep=20 indexed=21 lint=32 orderstart=32 orderclear=32 premerge=32 merged=114 end=117exit 0 merged by git
+14:27:54 #102016 run b102016-04a0c3bdad82.3: 179s  Tphases=pr=0 refs=12 decide=12 lintprep=14 indexed=15 lint=15 orderstart=15 orderunknown=19 premerge=19 merged=176 end=178exit 0 merged by git
+14:27:54 #103663 run b103663-e8dae09c9a7a.3: 82s  Tphases=pr=0 refs=34 decide=34 lintprep=37 indexed=38 lint=40 orderstart=40 orderclear=40 premerge=40 merged=80 end=82exit 0 merged by git
+14:27:54 #103392 run b103392-442dac5c7e4b.3: 115s  Tphases=pr=0 refs=12 decide=12 lintprep=18 indexed=19 lint=19 orderstart=19 orderunknown=27 premerge=27 merged=112 end=115exit 0 merged by git
+14:27:54 #102011 run b102011-344b47f716e7.3: 179s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=5 lint=9 orderstart=9 orderunknown=19 premerge=19 merged=176 end=179exit 0 merged by git
+14:27:54 #102053 run b102053-c5fc76259e8b.3: 178s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=18 orderstart=18 orderunknown=18 premerge=18 merged=175 end=178exit 0 merged by git
+14:27:54 #103543 run b103543-9eca5a342f64.3: 115s  Tphases=pr=0 refs=14 decide=15 lintprep=19 indexed=20 lint=32 orderstart=32 orderclear=32 premerge=32 merged=112 end=115exit 0 merged by git
+14:27:56 #102908 run b102908-5837ebaead10.3: 119s  Tphases=pr=0 refs=12 decide=13 lintprep=19 indexed=20 lint=21 orderstart=21 orderunknown=24 premerge=24 merged=115 end=119exit 0 merged by git
+14:27:56 #103329 run b103329-98138de3f63b.3: 117s  Tphases=pr=0 refs=12 decide=13 lintprep=20 indexed=21 lint=21 orderstart=21 orderunknown=28 premerge=28 merged=113 end=117exit 0 merged by git
+14:28:03 #96311 row b96311-b6993ed44573.3: head already given, saved batch row acknowledged
+14:28:03 #96315 row b96315-9b6af22db3fd.3: batch verdict of 2026-11-29T14:33:54Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
+14:28:03 #96318 row b96318-a2654c551ec4.3: batch verdict of 2026-11-29T14:18:33Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
+14:28:03 #96324 row b96324-60f60a7f5bc4.3: head already given, saved batch row acknowledged
+14:28:03 #102685 run b102685-8aab81e4b47b.3: 128s  Tphases=pr=0 refs=12 decide=12 lintprep=16 indexed=17 lint=18 orderstart=18 orderclear=18 premerge=18 merged=116 end=128exit 0 merged by git
+14:28:03 #96327 row b96327-cf341594eb44.3: head already given, saved batch row acknowledged
+14:28:03 #96331 row b96331-fc92fab5a7ca.3: batch verdict of 2026-11-29T14:15:27Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
+14:28:03 #96339 row b96339-3ce4507505ae.3: head already given, saved batch row acknowledged
+14:28:19 #108415 run b108415-38ead1a13d86.3: 14s  Tphases=pr=0 refs=7 decide=9 lint=9 end=14exit 0 REJECTED
+14:28:19 #101972 run b101972-d21e835d818d.3: 16s  Tphases=pr=0 refs=13 decide=14 lint=14 end=16exit 0 
+14:28:22 #108179 run b108179-01817c754050.3: 18s  Tphases=pr=0 refs=6 decide=8 lint=8 end=17exit 0 REJECTED
+14:28:24 #108691 run b108691-507d6ef5a77c.3: 19s  Tphases=pr=0 refs=7 decide=10 lint=10 end=19exit 0 REJECTED
+14:28:29 #108274 run 46435721935.1: 24s  Tphases=pr=0 refs=9 decide=9 lintprep=15 indexed=16 lint=18 end=24exit 0 REJECTED
+14:28:35 #108331 run b108331-eb735fefe6b5.3: 31s  Tphases=pr=0 refs=6 decide=7 lintprep=11 indexed=12 lint=20 end=31exit 0 REJECTED
+14:28:37 #100802 run b100802-3e5d6cd1ca1d.3: 0s  Tphases=pr=0 end=0exit 0 
+14:28:38 #101721 run b101721-591f5e0a29d0.3: 1s  Tphases=pr=0 end=1exit 0 
+14:28:38 #101817 run b101817-a265b380c1cb.3: 1s  Tphases=pr=0 end=1exit 0 
+14:28:38 #101838 run b101838-b4609d8e932e.3: 1s  Tphases=pr=0 end=1exit 0 
+14:28:38 #102219 run b102219-f257e3825204.3: 1s  Tphases=pr=0 end=1exit 0 
+14:28:38 #102231 run b102231-bd84d8b10a71.3: 1s  Tphases=pr=0 end=1exit 0 
+14:28:41 #101778 run b101778-a23c7aa16f2a.3: 4s  Tphases=pr=0 end=4exit 0 
+14:28:41 #101725 run b101725-ffffe17dfa90.3: 4s  Tphases=pr=0 end=4exit 0 
+14:28:41 #108683 run b108683-a1fa9bc4a824.3: 36s  Tphases=pr=0 refs=6 decide=7 lintprep=13 indexed=15 lint=25 end=36exit 0 REJECTED
+14:28:45 #102710 run b102710-a16a3fad480f.3: 1s  Tphases=pr=0 end=1exit 0 
+14:28:45 #102913 run b102913-2e36fb344cf7.3: 1s  Tphases=pr=0 end=0exit 0 
+14:28:46 #103246 run b103246-2938952b47cf.3: 0s  Tphases=pr=0 end=0exit 0 
+14:28:47 #102229 run b102229-9a94541ea7b3.3: 10s  Tphases=pr=0 refs=8 decide=8 lint=8 end=10exit 0 
+14:28:53 row b96341-0f2ca35e5c7e.3: batch verdict not on this runner yet, kept for a retry
+14:28:53 #96347 row b96347-631d566fadd7.3: head already given, saved batch row acknowledged
+14:28:53 #96349 row b96349-16bf204273f9.3: head already given, saved batch row acknowledged
+14:28:53 #96350 row b96350-84cbaaac4179.3: head already given, saved batch row acknowledged
+14:28:59 #96352 row b96352-ac80596d14c7.3: head already given, saved batch row acknowledged
+14:28:59 row b96355-7624bfaa0dd0.3: batch verdict not on this runner yet, kept for a retry
+14:28:59 #96356 row b96356-a5e3acb27e58.3: head already given, saved batch row acknowledged
+14:28:59 #96359 row b96359-e3dc7409b18a.3: head already given, saved batch row acknowledged
+14:29:00 #102749 run b102749-841df51f71ab.3: 16s  Tphases=pr=0 refs=4 decide=15 lint=15 end=16exit 0 
+14:29:01 #101031 run b101031-3db22614414c.3: 24s  Tphases=pr=0 refs=4 decide=6 lint=6 end=24exit 1  (comment refused, retried later)
+    unexpected end of JSON input
+    Tphases=pr=0 refs=4 decide=6 lint=6 end=24
+14:29:02 #102671 run b102671-337df5e0a766.3: 18s  Tphases=pr=0 refs=4 decide=6 lint=6 end=18exit 0 REJECTED
+14:29:02 #103174 run b103174-f548461916e4.3: 17s  Tphases=pr=0 refs=5 decide=6 lint=6 end=17exit 0 REJECTED
+14:29:06 #102569 run b102569-4835ccf6e3e9.3: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+14:29:11 #102192 run b102192-4b4c53ea1a56.3: 34s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=6 lint=11 end=34exit 0 REJECTED
+14:29:13 #102383 run b102383-4250fc8bea97.3: 12s  Tphases=pr=0 refs=4 decide=5 lint=5 end=12exit 0 REJECTED
+14:29:17 #102307 run b102307-6bb5bfb8b0f2.3: 17s  Tphases=pr=0 refs=10 decide=12 lint=12 end=17exit 0 REJECTED
+14:29:19 #102433 run b102433-1f9cb855ce8a.3: 17s  Tphases=pr=0 refs=10 decide=12 lint=12 end=17exit 0 REJECTED
+14:29:21 #102486 run b102486-e5d4eaea91a2.3: 18s  Tphases=pr=0 refs=9 decide=12 lint=12 end=18exit 0 REJECTED
+14:29:25 #102825 run b102825-1b7314a9bb71.3: 6s  Tphases=pr=0 refs=5 decide=5 lint=5 end=6exit 0 
+14:29:25 #102736 run b102736-cb825f83382d.3: 14s  Tphases=pr=0 refs=9 decide=10 lint=10 end=14exit 0 REJECTED
+14:29:30 #103061 run b103061-9beff1b8ff7a.3: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+14:29:36 #103052 run b103052-cba4d5dfd0e4.3: 10s  Tphases=pr=0 refs=4 decide=6 lint=6 end=10exit 0 REJECTED
+14:29:37 #103095 run b103095-ced0ddbd03da.3: 7s  Tphases=pr=0 refs=6 decide=6 lint=6 end=7exit 0 
+14:29:41 #102853 run b102853-d47b30688cfa.3: 15s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=6 lint=9 end=15exit 0 REJECTED
+14:29:50 #96360 row b96360-882f362cfa12.3: head already given, saved batch row acknowledged
+14:29:50 #96365 row b96365-ec21d31345ee.3: head already given, saved batch row acknowledged
+14:29:50 #96375 row b96375-0128ec6ec29b.3: batch verdict of 2026-11-29T14:39:23Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
+14:30:01 #96376 row b96376-64263fa0e90e.3: head already given, saved batch row acknowledged
+14:30:01 row b96376-65a8a92d0dc7.3: batch verdict not on this runner yet, kept for a retry
+14:30:03 #96376 row b96376-bf82cd903151.3: head already given, saved batch row acknowledged
+14:30:03 #96381 row b96381-0bc681e2c1c8.3: head already given, saved batch row acknowledged
+14:30:05 #103994 run b103994-8629b4bd3fed.3: 212s group commit: 39 merges fetch=19.143857469s build=1.329913733s push=21.548619063s builder=group slot=17 requests=43 Tphases=pr=0 refs=33 decide=33 lintprep=38 indexed=38 lint=38 orderstart=38 orderunknown=56 premerge=56 merged=211 end=212exit 0 merged by git
+14:30:05 #106549 run b106549-a90735e924f3.3: 168s  Tphases=pr=0 refs=5 decide=5 lintprep=9 indexed=9 lint=9 orderstart=9 orderunknown=12 premerge=12 merged=167 end=168exit 0 merged by git
+14:30:05 #96382 row b96382-b848a0d58ff9.3: head already given, saved batch row acknowledged
+14:30:05 #107048 run b107048-5e8751e3b4ec.3: 168s  Tphases=pr=0 refs=20 decide=20 lintprep=22 indexed=23 lint=23 orderstart=23 orderclear=23 premerge=23 merged=166 end=168exit 0 merged by git
+14:30:05 #105305 run b105305-bc59fd9d0e15.3: 211s  Tphases=pr=0 refs=24 decide=25 lintprep=28 indexed=29 lint=29 orderstart=29 orderunknown=54 premerge=54 merged=209 end=210exit 0 merged by git
+14:30:05 #107305 run b107305-39755cdf7bf9.3: 168s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=6 lint=9 orderstart=9 ordersame=38 premerge=38 end=168exit 0 already on main
+14:30:05 #106792 run b106792-2766c588ef41.3: 169s  Tphases=pr=1 refs=6 decide=6 lintprep=9 indexed=9 lint=9 orderstart=9 orderunknown=12 premerge=12 merged=167 end=169exit 0 merged by git
+14:30:05 #107355 run b107355-973cb52c0490.3: 167s  Tphases=pr=0 refs=6 decide=6 lintprep=9 indexed=9 lint=9 orderstart=9 orderunknown=19 premerge=19 merged=165 end=167exit 0 merged by git
+14:30:05 #106914 run b106914-4605f71b48f6.3: 168s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=7 lint=8 orderstart=8 orderunknown=11 premerge=11 merged=166 end=168exit 0 merged by git
+14:30:06 #90170 run 46438593735.1: 151s  Tphases=pr=0 refs=16 decide=16 lintprep=21 indexed=21 lint=25 orderstart=25 orderclear=25 premerge=25 merged=149 end=151exit 0 merged by git
+14:30:06 #107423 run b107423-5d5977eb254d.3: 151s  Tphases=pr=0 refs=21 decide=21 lintprep=32 indexed=32 lint=35 orderstart=35 orderclear=35 premerge=35 end=151exit 0 already on main
+14:30:06 #104150 run b104150-05607bf9f779.3: 212s  Tphases=pr=0 refs=54 decide=55 lintprep=58 indexed=59 lint=59 orderstart=59 orderclear=59 premerge=59 merged=210 end=212exit 0 merged by git
+14:30:06 #108545 run b108545-372e80caa92f.3: 122s  Tphases=pr=0 refs=8 decide=9 lintprep=12 indexed=14 lint=14 orderstart=14 orderunknown=17 premerge=17 merged=119 end=121exit 0 merged by git
+14:30:06 #102156 run b102156-b091e2c1274f.3: 123s  Tphases=pr=0 refs=5 decide=5 lintprep=10 indexed=11 lint=11 orderstart=11 orderunknown=14 premerge=14 merged=120 end=122exit 0 merged by git
+14:30:06 #108513 run b108513-71a7c2a4d3c4.3: 122s  Tphases=pr=0 refs=7 decide=8 lintprep=11 indexed=13 lint=13 orderstart=13 orderunknown=17 premerge=17 merged=120 end=122exit 0 merged by git
+14:30:06 #108602 run b108602-2db610bf761f.3: 121s  Tphases=pr=0 refs=6 decide=7 lintprep=12 indexed=14 lint=14 orderstart=14 orderunknown=17 premerge=17 merged=119 end=121exit 0 merged by git
+14:30:06 #108902 run b108902-c14091a38c40.3: 120s  Tphases=pr=0 refs=7 decide=7 lintprep=13 indexed=14 lint=14 orderstart=14 orderunknown=16 premerge=16 merged=118 end=120exit 0 merged by git
+14:30:06 #105646 run b105646-378ca90b039e.3: 205s  Tphases=pr=0 refs=16 decide=16 lintprep=20 indexed=20 lint=23 orderstart=23 orderunknown=47 premerge=47 end=205exit 0 already on main
+14:30:06 #106055 run b106055-2cbb00d77a50.3: 204s  Tphases=pr=0 refs=18 decide=18 lintprep=21 indexed=22 lint=23 orderstart=23 orderunknown=46 premerge=46 merged=201 end=204exit 0 merged by git
+14:30:06 #107693 run b107693-528f54532912.3: 123s  Tphases=pr=1 refs=16 decide=16 lintprep=21 indexed=22 lint=22 orderstart=22 orderclear=22 premerge=22 merged=121 end=123exit 0 merged by git
+14:30:06 #107420 run b107420-5049bbddc068.3: 152s  Tphases=pr=0 refs=4 decide=4 lintprep=5 indexed=5 lint=5 orderstart=5 orderunknown=16 premerge=16 merged=149 end=152exit 0 merged by git
+14:30:06 #108747 run b108747-298201f24ba1.3: 120s  Tphases=pr=0 refs=5 decide=5 lintprep=10 indexed=12 lint=20 orderstart=20 orderclear=20 premerge=20 end=120exit 0 already on main
+14:30:06 #90204 run 46438601968.1: 152s  Tphases=pr=0 refs=15 decide=15 lintprep=21 indexed=22 lint=26 orderstart=26 orderclear=26 premerge=26 merged=149 end=152exit 0 merged by git
+14:30:06 #105421 run b105421-b74cdd6e162a.3: 212s  Tphases=pr=0 refs=24 decide=24 lintprep=27 indexed=29 lint=29 orderstart=29 orderunknown=54 premerge=54 merged=209 end=212exit 0 merged by git
+14:30:06 #96549 run b96549-2ac63c4352f0.3: 123s  Tphases=pr=0 refs=5 decide=5 lintprep=10 indexed=11 lint=14 orderstart=15 orderclear=15 premerge=15 merged=120 end=123exit 0 merged by git
+14:30:06 #108135 run b108135-1ef6d5f6beb0.3: 122s  Tphases=pr=0 refs=6 decide=7 lintprep=13 indexed=14 lint=17 orderstart=17 orderclear=17 premerge=17 merged=120 end=122exit 0 merged by git
+14:30:07 #104746 run b104746-9cd6fd31b558.3: 213s  Tphases=pr=0 refs=24 decide=24 lintprep=28 indexed=28 lint=30 orderstart=30 orderunknown=55 premerge=55 merged=210 end=213exit 0 merged by git
+14:30:07 #90118 run b90118-0859c0d087fd.3: 89s  Tphases=pr=0 refs=13 decide=13 lintprep=17 indexed=17 lint=26 orderstart=26 orderclear=26 premerge=26 merged=87 end=89exit 0 merged by git
+14:30:07 #103259 run b103259-557d0a31897b.3: 81s  Tphases=pr=0 refs=5 decide=5 lintprep=8 indexed=8 lint=8 orderstart=8 orderunknown=14 premerge=14 merged=79 end=81exit 0 merged by git
+14:30:07 #102602 run b102602-1eeb56e77bca.3: 82s  Tphases=pr=0 refs=7 decide=7 lintprep=23 indexed=23 lint=23 orderstart=23 orderclear=23 premerge=23 merged=80 end=82exit 0 merged by git
+14:30:07 #107737 run b107737-e515108bcb1a.3: 123s  Tphases=pr=0 refs=17 decide=17 lintprep=21 indexed=22 lint=22 orderstart=22 orderclear=22 premerge=22 merged=120 end=122exit 0 merged by git
+14:30:07 #102268 run b102268-8446f5e413a8.3: 83s  Tphases=pr=0 refs=15 decide=15 lintprep=25 indexed=25 lint=25 orderstart=25 orderclear=25 premerge=25 merged=80 end=83exit 0 merged by git
+14:30:07 #89735 run b89735-0e498f5bdc52.3: 90s  Tphases=pr=0 refs=9 decide=9 lintprep=13 indexed=13 lint=23 orderstart=23 orderclear=23 premerge=23 merged=87 end=90exit 0 merged by git
+14:30:08 #102233 run b102233-a20581ab4754.3: 68s  Tphases=pr=0 refs=12 decide=13 lintprep=15 indexed=15 lint=15 orderstart=15 orderclear=15 premerge=15 merged=65 end=68exit 0 merged by git
+14:30:08 #105972 run b105972-8aea55a04a7c.3: 206s  Tphases=pr=0 refs=10 decide=10 lintprep=12 indexed=13 lint=14 orderstart=14 orderunknown=46 premerge=46 merged=201 end=206exit 0 merged by git
+14:30:09 #104795 run b104795-28be8faa4ca9.3: 216s  Tphases=pr=0 refs=34 decide=34 lintprep=37 indexed=37 lint=37 orderstart=37 orderunknown=55 premerge=55 merged=210 end=216exit 0 merged by git
+14:30:09 #107175 run b107175-b51b4258fa7b.3: 172s  Tphases=pr=0 refs=12 decide=12 lintprep=15 indexed=15 lint=15 orderstart=15 orderunknown=20 premerge=20 merged=166 end=172exit 0 merged by git
+14:30:09 #106451 run b106451-d535946c1fc7.3: 204s  Tphases=pr=0 refs=30 decide=30 lintprep=32 indexed=32 lint=32 orderstart=32 orderunknown=43 premerge=43 merged=198 end=204exit 0 merged by git
+14:30:09 #107976 run b107976-4652223c306b.3: 125s  Tphases=pr=0 refs=5 decide=6 lintprep=10 indexed=11 lint=13 orderstart=13 orderunknown=17 premerge=17 merged=120 end=125exit 0 merged by git
+14:30:10 #108575 run b108575-9c3b551474f0.3: 126s  Tphases=pr=0 refs=18 decide=18 lintprep=21 indexed=21 lint=21 orderstart=21 orderclear=21 premerge=21 merged=120 end=126exit 0 merged by git
+14:30:10 #107925 run b107925-5028a6cb5b52.3: 126s  Tphases=pr=0 refs=3 decide=3 lintprep=8 indexed=9 lint=21 orderstart=21 orderclear=21 premerge=21 merged=120 end=126exit 0 merged by git
+14:30:10 #108706 run b108706-82b0f4d45f07.3: 125s  Tphases=pr=0 refs=7 decide=8 lintprep=14 indexed=15 lint=24 orderstart=24 orderclear=24 premerge=24 merged=119 end=125exit 0 merged by git
+14:30:10 #108690 run b108690-2d6d6597d282.3: 125s  Tphases=pr=0 refs=4 decide=5 lintprep=10 indexed=14 lint=18 orderstart=18 orderclear=19 premerge=19 merged=119 end=125exit 0 merged by git
+14:30:11 #100990 run b100990-05dba705c939.3: 94s  Tphases=pr=0 refs=3 decide=4 lintprep=8 indexed=9 lint=11 orderstart=11 orderunknown=13 premerge=13 merged=87 end=94exit 0 merged by git
+14:30:14 #103198 run b103198-6a834daef65a.3: 6s  Tphases=pr=0 refs=5 decide=5 lint=5 end=6exit 0 
+14:30:17 #104514 run b104514-e0ee9f681574.3: 1s  Tphases=pr=0 end=1exit 1 
+14:30:17 #104319 run b104319-93383cabec59.3: 1s  Tphases=pr=0 end=1exit 1 
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=1
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=1
+14:30:17 #104319 run b104319-93383cabec59.3: worker failed before a decision, retained for retry
+14:30:17 #104514 run b104514-e0ee9f681574.3: worker failed before a decision, retained for retry
+14:30:17 #105077 run b105077-4caf39b0f367.3: 1s  Tphases=pr=0 end=1exit 1 
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=1
+14:30:17 #105077 run b105077-4caf39b0f367.3: worker failed before a decision, retained for retry
+14:30:17 #105219 run b105219-deef1b12638e.3: 1s  Tphases=pr=0 end=1exit 1 
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=1
+14:30:17 #105219 run b105219-deef1b12638e.3: worker failed before a decision, retained for retry
+14:30:17 #105354 run b105354-1f2593ee5f46.3: 0s  Tphases=pr=0 end=0exit 1 
+14:30:17 #105250 run b105250-cf70db4f02df.3: 1s  Tphases=pr=0 end=0exit 1 
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=0
+14:30:17 #103103 run b103103-bc3072bbd107.3: 12s  Tphases=pr=0 end=11exit 1 
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=0
+14:30:17 #103336 run b103336-09518e4c84d0.3: 1s  Tphases=pr=0 end=1exit 0 
+    stream error: stream ID 1; CANCEL; received from peer
+    Tphases=pr=0 end=11
+14:30:17 #105250 run b105250-cf70db4f02df.3: worker failed before a decision, retained for retry
+14:30:17 #105354 run b105354-1f2593ee5f46.3: worker failed before a decision, retained for retry
+14:30:18 #103103 run b103103-bc3072bbd107.3: worker failed before a decision, retained for retry
+14:30:18 #105788 run b105788-81ce70517614.3: 1s  Tphases=pr=0 end=1exit 1 
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=1
+14:30:18 #105838 run b105838-33c51e65bd5f.3: 1s  Tphases=pr=0 end=1exit 1 
+14:30:18 #105788 run b105788-81ce70517614.3: worker failed before a decision, retained for retry
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=1
+14:30:18 #105838 run b105838-33c51e65bd5f.3: worker failed before a decision, retained for retry
+14:30:18 #105843 run b105843-72a44a6130fb.3: 1s  Tphases=pr=0 end=1exit 1 
+14:30:18 #103229 run b103229-486e94a0b5d8.3: 10s  Tphases=pr=0 end=10exit 0 
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=1
+14:30:18 #105843 run b105843-72a44a6130fb.3: worker failed before a decision, retained for retry
+14:30:18 #106105 run b106105-f696e0069a5c.3: 1s  Tphases=pr=0 end=1exit 1 
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=1
+14:30:18 #106105 run b106105-f696e0069a5c.3: worker failed before a decision, retained for retry
+14:30:19 #103108 run b103108-4a4bd0b3e525.3: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+14:30:19 #103108 run b103108-4a4bd0b3e525.3: worker failed before a decision, retained for retry
+14:30:19 #90992 run 46438977185.1: 17s  Tphases=pr=0 refs=9 decide=9 lintprep=11 indexed=11 lint=13 end=17exit 0 REJECTED
+14:30:22 #105639 run b105639-8e98e2f039da.3: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+14:30:22 #103286 run b103286-8a4090a619e6.3: 7s  Tphases=pr=0 refs=4 decide=5 lint=5 end=6exit 0 
+14:30:23 #108112 run b108112-a09f870d6a04.3: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+14:30:24 #108281 run b108281-8dc72e46d83f.3: 6s  Tphases=pr=0 refs=6 decide=6 lint=6 end=6exit 0 REJECTED
+without a comment
+14:30:26 #108943 run b108943-b29f28106239.3: 7s  Tphases=pr=0 refs=7 decide=7 lint=7 end=7exit 0 REJECTED
+without a comment
+14:30:27 #103341 run b103341-a73e5ba28668.3: 11s  Tphases=pr=0 refs=4 decide=5 lint=5 end=11exit 0 REJECTED
+14:30:34 #107576 run b107576-9e3094afd9fb.3: 16s  Tphases=pr=0 refs=9 decide=11 lint=11 end=16exit 0 REJECTED
+14:30:36 #103343 run b103343-25fd28c50394.3: 20s  Tphases=pr=0 refs=18 decide=19 lint=19 end=20exit 0 
+14:30:46 #98731 run b98731-e7d6ec99e834.3: 8s  Tphases=pr=0 refs=5 decide=7 lint=7 end=8exit 0 
+14:30:48 #94616 run b94616-a581e88c640d.3: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+14:30:48 #94616 run b94616-a581e88c640d.3: worker failed before a decision, retained for retry
+14:30:49 #97388 run b97388-0bcf78b4ee77.3: 12s  Tphases=pr=0 refs=11 decide=11 lint=11 end=12exit 0 REJECTED
+without a comment
+14:30:49 #108977 run b108977-b603152011e3.3: 30s  Tphases=pr=0 refs=17 decide=18 lint=18 end=30exit 0 REJECTED
+14:30:49 #99188 run b99188-520dc7c90134.3: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+14:30:49 #99188 run b99188-520dc7c90134.3: worker failed before a decision, retained for retry
+14:30:50 #103570 run b103570-80f76106c47b.3: 34s  Tphases=pr=0 refs=16 decide=16 lintprep=20 indexed=20 lint=22 end=34exit 0 REJECTED
+14:30:50 #99344 run b99344-34b2cd023da8.3: 11s  Tphases=pr=0 refs=10 decide=11 lint=11 end=11exit 0 REJECTED
+without a comment
+14:30:52 #98706 run b98706-4f4d52fa0771.3: 14s  Tphases=pr=1 refs=14 decide=14 lint=14 end=14exit 0 REJECTED
+without a comment
+14:30:54 #99199 run b99199-75234563a502.3: 16s  Tphases=pr=0 refs=10 decide=11 lint=11 end=16exit 0 REJECTED
+14:30:59 #99542 run b99542-6e05f54c0036.3: 20s  Tphases=pr=0 refs=17 decide=18 lint=18 end=19exit 0 
+14:31:00 #99557 run b99557-7e155f54c428.3: 21s  Tphases=pr=0 refs=13 decide=15 lint=15 end=21exit 0 REJECTED
+14:31:01 #97695 run b97695-134421f83e9f.3: 23s  Tphases=pr=0 refs=22 decide=23 lint=23 end=23exit 0 REJECTED
+without a comment
+14:31:01 #98373 run b98373-d84c25474fa4.3: 24s  Tphases=pr=0 refs=5 decide=10 lint=10 end=24exit 0 REJECTED
+14:31:04 #99252 run b99252-a1311151ca11.3: 26s  Tphases=pr=0 refs=21 decide=26 lint=26 end=26exit 0 REJECTED
+without a comment
+14:31:06 #99603 run b99603-35dbd2648afe.3: 17s  Tphases=pr=0 refs=5 decide=8 lint=8 end=17exit 0 REJECTED
+14:31:07 #96383 row b96383-d061d3c67704.3: head already given, saved batch row acknowledged
+14:31:07 #96385 row b96385-388c81b3b080.3: head already given, saved batch row acknowledged
+14:31:07 #96385 row b96385-6919210d23c9.3: batch verdict of 2026-11-29T14:11:42Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
+14:31:07 #96387 row b96387-807a80a7bd10.3: head already given, saved batch row acknowledged
+14:31:07 #96388 row b96388-c3d3d833d17d.3: head already given, saved batch row acknowledged
+14:31:08 #96393 row b96393-001faa66a80c.3: head already given, saved batch row acknowledged
+14:31:08 #96395 row b96395-a659ae3293d0.3: head already given, saved batch row acknowledged
+14:31:08 #96397 row b96397-e9ef39f5edd0.3: batch verdict of 2026-11-29T14:14:24Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
+14:31:08 #81694 run b81694-ae95c5c137eb.3: 1s  Tphases=pr=0 end=1exit 1 
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=1
+14:31:08 #81694 run b81694-ae95c5c137eb.3: worker failed before a decision, retained for retry
+14:31:08 #98639 run b98639-a3b83d5ba522.3: 31s  Tphases=pr=0 refs=11 decide=11 lintprep=16 indexed=18 lint=23 end=31exit 0 REJECTED
+14:31:09 #98794 run b98794-3bbd4ad2dbb6.3: 31s  Tphases=pr=0 refs=24 decide=28 lint=28 end=31exit 0 REJECTED
+14:31:12 #99561 run b99561-84f8191f37bb.3: 25s  Tphases=pr=0 refs=15 decide=20 lint=20 end=25exit 0 REJECTED
+14:31:12 #99129 run b99129-7ad43e11ea2c.3: 34s  Tphases=pr=0 refs=25 decide=30 lint=30 end=34exit 0 REJECTED
+14:31:12 #99523 run b99523-9615a7ef0d37.3: 33s  Tphases=pr=0 refs=18 decide=22 lint=22 end=33exit 0 REJECTED
+14:31:17 #98479 run b98479-18994c4443c1.3: 40s  Tphases=pr=0 refs=26 decide=33 lint=33 end=40exit 0 REJECTED
+14:31:18 #99119 run b99119-833ce57e7d70.3: 40s  Tphases=pr=0 refs=25 decide=33 lint=33 end=40exit 0 REJECTED
+14:31:21 #99284 run b99284-51761bccfcea.3: 42s  Tphases=pr=0 refs=22 decide=27 lint=27 end=42exit 1  (comment refused, retried later)
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 refs=22 decide=27 lint=27 end=42
+14:31:21 #100293 run b100293-4ceffe445b6e.3: 1s  Tphases=pr=0 end=1exit 0 
+14:31:25 #99647 run b99647-c734c2d41e8c.3: 17s  Tphases=pr=0 refs=9 decide=11 lint=11 end=17exit 0 REJECTED
+14:31:25 #99743 run b99743-1e6108c628c5.3: 17s  Tphases=pr=0 refs=5 decide=12 lint=12 end=17exit 0 REJECTED
+14:31:27 #99621 run b99621-4f78835fecf3.3: 19s  Tphases=pr=0 refs=11 decide=14 lint=14 end=19exit 0 REJECTED
+14:31:30 #100018 run b100018-80cb70b6c3fc.3: 11s  Tphases=pr=0 refs=4 decide=6 lint=6 end=11exit 0 REJECTED
+14:31:30 #100269 run b100269-6a6d20d986db.3: 11s  Tphases=pr=0 refs=8 decide=8 lint=8 end=10exit 0 
+14:31:38 #100583 run b100583-6b32e297b18b.3: 17s  Tphases=pr=0 refs=7 decide=11 lint=11 end=17exit 0 REJECTED
+14:31:40 #101031 run b101031-3db22614414c.3: 6s  Tphases=pr=0 end=6exit 0 
+14:31:44 #100634 run b100634-a8f44ac0e5a3.3: 10s  Tphases=pr=0 end=10exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=10
+14:31:44 #100634 run b100634-a8f44ac0e5a3.3: worker failed before a decision, retained for retry
+14:31:45 #101199 run b101199-cbf52874d4fa.3: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+14:31:45 #101199 run b101199-cbf52874d4fa.3: worker failed before a decision, retained for retry
+14:31:45 #100957 run b100957-165e294b66d5.3: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+14:31:45 #100957 run b100957-165e294b66d5.3: worker failed before a decision, retained for retry
+14:31:45 #101138 run b101138-8f70312886d7.3: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+14:31:45 #101138 run b101138-8f70312886d7.3: worker failed before a decision, retained for retry
+14:31:47 #100538 run b100538-d47df10b8d4b.3: 27s  Tphases=pr=0 refs=15 decide=26 lint=26 end=27exit 0 
+14:31:57 #101161 run b101161-6050069823d0.3: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+14:31:57 #101161 run b101161-6050069823d0.3: worker failed before a decision, retained for retry
+14:32:05 #96397 row b96397-efdf73971b7c.3: head already given, saved batch row acknowledged
+14:32:06 #100164 run b100164-0c42c647c88b.3: 47s  Tphases=pr=0 refs=31 decide=33 lint=33 end=47exit 0 REJECTED
+14:32:09 #90702 run 46439322252.1: 26s  Tphases=pr=0 refs=15 decide=15 lintprep=17 indexed=17 lint=19 end=26exit 0 REJECTED
+14:32:12 #96400 row b96400-991a2f223ea2.3: batch verdict of 2026-11-29T14:34:27Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
+14:32:12 #96403 row b96403-f1e075d72f4d.3: head already given, saved batch row acknowledged
+14:32:14 #96406 row b96406-22bbb19f1e31.3: head already given, saved batch row acknowledged
+14:32:14 row b96408-2b996d71e2e1.3: batch verdict not on this runner yet, kept for a retry
+14:32:15 #96409 row b96409-d1268c851bfe.3: batch verdict of 2026-11-29T14:23:56Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
+14:32:16 #96413 row b96413-cc2134d3a5b2.3: batch verdict of 2026-11-29T14:31:15Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
+14:32:17 #106177 run b106177-879ebcc1d6e8.3: 333s  Tphases=pr=0 refs=10 decide=10 lintprep=12 indexed=12 lint=14 orderstart=14 ordersame=204 premerge=204 end=333exit 0 already on main
+14:32:17 #103474 run b103474-3db071aabba1.3: 120s  Tphases=pr=0 refs=5 decide=5 lintprep=9 indexed=9 lint=11 orderstart=11 orderunknown=19 premerge=19 end=120exit 0 already on main
+14:32:17 #102350 run b102350-412af5a59e52.3: 195s group commit: 24 merges fetch=10.838995748s build=1.643378622s push=29.392513064s builder=group slot=28 requests=34 Tphases=pr=0 refs=10 decide=10 lintprep=13 indexed=13 lint=19 orderstart=19 orderclear=19 premerge=19 end=195exit 0 already on main
+14:32:17 #107546 run b107546-34446029cdf1.3: 281s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=7 lint=8 orderstart=8 ordersame=153 premerge=153 end=281exit 0 already on main
+14:32:17 #108726 run b108726-49c5e1f98d69.3: 250s  Tphases=pr=0 refs=5 decide=6 lintprep=12 indexed=13 lint=13 orderstart=13 ordersame=122 premerge=122 end=250exit 0 already on main
+14:32:17 #108914 run b108914-4baf581d73a3.3: 118s  Tphases=pr=0 refs=5 decide=5 lintprep=7 indexed=8 lint=11 orderstart=11 orderunknown=16 premerge=16 end=118exit 0 already on main
+14:32:17 #98286 run b98286-ad1f7a0000bb.3: 100s  Tphases=pr=0 refs=13 decide=13 lintprep=17 indexed=18 lint=24 orderstart=24 orderunknown=26 premerge=26 end=100exit 0 already on main
+14:32:17 #97698 run b97698-dcfe46e3b8f0.3: 100s  Tphases=pr=0 refs=12 decide=12 lintprep=16 indexed=17 lint=21 orderstart=21 orderunknown=23 premerge=23 end=100exit 0 already on main
+14:32:17 #96418 row b96418-a2a01cc99eac.3: batch verdict of 2026-11-29T14:23:49Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
+14:32:17 #102742 run b102742-d4033c8fdc57.3: 186s  Tphases=pr=0 refs=5 decide=6 lintprep=7 indexed=7 lint=7 orderstart=7 orderunknown=10 premerge=10 merged=184 end=186exit 0 merged by git
+14:32:17 #97737 run b97737-e937627a63e6.3: 100s  Tphases=pr=0 refs=25 decide=26 lintprep=28 indexed=28 lint=28 orderstart=28 orderclear=28 premerge=28 merged=98 end=100exit 0 merged by git
+14:32:17 #99150 run b99150-897b40893917.3: 99s  Tphases=pr=0 refs=23 decide=24 lintprep=26 indexed=26 lint=27 orderstart=27 orderunknown=34 premerge=34 merged=98 end=99exit 0 merged by git
+14:32:17 #99464 run b99464-bed612f22bae.3: 98s  Tphases=pr=0 refs=6 decide=6 lintprep=8 indexed=8 lint=8 orderstart=8 orderunknown=33 premerge=33 merged=97 end=98exit 0 merged by git
+14:32:17 #103183 run b103183-6b10e3352981.3: 130s  Tphases=pr=0 refs=10 decide=11 lintprep=12 indexed=13 lint=13 orderstart=13 orderclear=13 premerge=13 merged=127 end=129exit 0 merged by git
+14:32:17 #98974 run b98974-996f1fee9cf4.3: 99s  Tphases=pr=0 refs=21 decide=21 lintprep=32 indexed=32 lint=32 orderstart=32 orderclear=32 premerge=32 merged=97 end=99exit 0 merged by git
+14:32:17 #98799 run b98799-6deeacfcdf0d.3: 99s  Tphases=pr=0 refs=12 decide=12 lintprep=16 indexed=18 lint=18 orderstart=18 orderunknown=32 premerge=32 merged=97 end=99exit 0 merged by git
+14:32:18 #102771 run b102771-3e3ef4484e5d.3: 183s  Tphases=pr=0 refs=5 decide=5 lintprep=6 indexed=7 lint=7 orderstart=7 orderunknown=7 premerge=7 merged=181 end=183exit 0 merged by git
+14:32:18 #98093 run b98093-b232518247b4.3: 100s  Tphases=pr=0 refs=23 decide=24 lintprep=35 indexed=36 lint=36 orderstart=36 orderclear=37 premerge=37 merged=99 end=100exit 0 merged by git
+14:32:18 #99909 run b99909-150d234dee64.3: 59s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=9 lint=9 orderstart=9 orderunknown=11 premerge=11 merged=57 end=58exit 0 merged by git
+14:32:18 #99499 run b99499-9c3c528bc486.3: 99s  Tphases=pr=0 refs=21 decide=22 lintprep=34 indexed=35 lint=44 orderstart=44 orderclear=44 premerge=44 end=99exit 0 already on main
+14:32:18 #103642 run b103642-1d1e087a714c.3: 122s  Tphases=pr=0 refs=6 decide=6 lintprep=9 indexed=9 lint=9 orderstart=9 orderunknown=19 premerge=19 merged=119 end=122exit 0 merged by git
+14:32:18 #99919 run b99919-e40badf7b4c7.3: 59s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=6 lint=6 orderstart=6 orderunknown=11 premerge=11 merged=57 end=59exit 0 merged by git
+14:32:18 #107544 run b107544-7c5a3208f658.3: 121s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=8 lint=11 orderstart=11 orderunknown=17 premerge=17 merged=117 end=120exit 0 merged by git
+14:32:18 #99387 run b99387-6ee999712cb4.3: 99s  Tphases=pr=0 refs=21 decide=22 lintprep=31 indexed=31 lint=32 orderstart=32 orderunknown=33 premerge=33 merged=97 end=99exit 0 merged by git
+14:32:18 #103020 run b103020-808439b4678d.3: 172s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 merged=169 end=172exit 0 merged by git
+14:32:18 #102324 run b102324-e6a69be8deec.3: 198s  Tphases=pr=1 refs=11 decide=11 lintprep=14 indexed=14 lint=20 orderstart=20 orderclear=20 premerge=20 merged=195 end=198exit 0 merged by git
+14:32:18 #99340 run b99340-23f28b4aff3f.3: 99s  Tphases=pr=0 refs=19 decide=20 lintprep=24 indexed=25 lint=25 orderstart=25 orderunknown=33 premerge=33 merged=97 end=99exit 0 merged by git
+14:32:18 #99324 run b99324-a275d4e043e9.3: 99s  Tphases=pr=0 refs=15 decide=15 lintprep=20 indexed=21 lint=22 orderstart=22 orderunknown=33 premerge=33 merged=97 end=99exit 0 merged by git
+14:32:18 #99194 run b99194-a75308e50615.3: 100s  Tphases=pr=0 refs=14 decide=14 lintprep=21 indexed=22 lint=22 orderstart=22 orderunknown=34 premerge=34 merged=98 end=100exit 0 merged by git
+14:32:18 #97335 run b97335-514bf186ccea.3: 101s  Tphases=pr=0 refs=10 decide=11 lintprep=14 indexed=16 lint=18 orderstart=18 orderclear=19 premerge=19 end=101exit 0 already on main
+14:32:19 #100853 run b100853-8bb5782c5bf0.3: 45s  Tphases=pr=0 refs=36 decide=38 lint=38 end=45exit 0 REJECTED
+14:32:19 #96703 run b96703-17ae796566aa.3: 102s  Tphases=pr=0 refs=4 decide=4 lintprep=23 indexed=24 lint=25 orderstart=25 orderclear=25 premerge=25 merged=98 end=102exit 0 merged by git
+14:32:19 #107673 run b107673-69ed09a5408c.3: 121s  Tphases=pr=0 refs=5 decide=6 lintprep=9 indexed=9 lint=9 orderstart=9 orderunknown=17 premerge=17 merged=117 end=121exit 0 merged by git
+14:32:19 #99250 run b99250-2f1ebae3d6cb.3: 101s  Tphases=pr=0 refs=14 decide=15 lintprep=19 indexed=20 lint=21 orderstart=21 orderunknown=34 premerge=34 merged=98 end=101exit 0 merged by git
+14:32:19 #104035 run b104035-fb448fe79125.3: 123s  Tphases=pr=0 refs=5 decide=5 lintprep=8 indexed=8 lint=8 orderstart=8 orderunknown=19 premerge=19 merged=119 end=123exit 0 merged by git
+14:32:19 #98606 run b98606-7ebcaa513524.3: 102s  Tphases=pr=0 refs=11 decide=12 lintprep=15 indexed=16 lint=17 orderstart=17 orderunknown=33 premerge=33 merged=98 end=102exit 0 merged by git
+14:32:21 #105681 run b105681-7a586551b323.3: 1s  Tphases=pr=0 end=1exit 1 
+    gh: Not Found (HTTP 404)
+    Tphases=pr=0 end=1
+14:32:21 #105681 run b105681-7a586551b323.3: worker failed before a decision, retained for retry
+14:32:28 #108990 run b108990-f95692e65fcc.3: 5s  Tphases=pr=0 refs=3 decide=4 lint=4 end=5exit 0 
+14:32:29 #109359 run b109359-135d20eb162f.3: 5s  Tphases=pr=0 refs=4 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+14:32:30 #109288 run b109288-457a807483e9.3: 7s  Tphases=pr=0 refs=6 decide=7 lint=7 end=7exit 0 REJECTED
+without a comment
+14:32:31 #109302 run b109302-5cc2b94e132a.3: 8s  Tphases=pr=0 refs=6 decide=7 lint=7 end=7exit 0 REJECTED
+without a comment
+14:32:31 #103677 run b103677-a17778b17ba7.3: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+14:32:31 #103677 run b103677-a17778b17ba7.3: worker failed before a decision, retained for retry
+14:32:32 #109459 run b109459-72f7f471c545.3: 8s  Tphases=pr=0 refs=7 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+14:32:32 #103552 run b103552-a240b3e43a13.3: 13s  Tphases=pr=0 refs=6 decide=8 lint=8 end=13exit 0 REJECTED
+14:32:32 #109448 run b109448-664e16246ab7.3: 9s  Tphases=pr=0 refs=7 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+14:32:32 #105796 run b105796-54fb4f7e943d.3: 12s  Tphases=pr=0 refs=11 decide=12 lint=12 end=12exit 0 REJECTED
+without a comment
+14:32:35 #109358 run b109358-a9c287d0aff3.3: 12s  Tphases=pr=0 refs=10 decide=10 lint=10 end=12exit 0 
+14:32:38 #109175 run b109175-06c4768edbd9.3: 16s  Tphases=pr=0 refs=7 decide=11 lint=11 end=16exit 0 REJECTED
+14:32:39 #157472 run 46439885650.1: 25s  Tphases=pr=0 refs=6 decide=8 lint=8 end=25exit 1  (comment refused, retried later)
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 refs=6 decide=8 lint=8 end=25
+14:32:43 #109340 run b109340-3820189f0eac.3: 20s  Tphases=pr=0 refs=9 decide=13 lint=13 end=20exit 0 REJECTED
+14:32:45 #109299 run b109299-5ac9682f628f.3: 23s  Tphases=pr=0 refs=3 decide=4 lintprep=10 indexed=11 lint=16 end=22exit 0 REJECTED
+14:32:45 row b109820-ed3fc519270b.3: batch verdict not on this runner yet, kept for a retry
+14:32:48 #109208 run 46433947033.1: 25s  Tphases=pr=0 refs=8 decide=8 lintprep=13 indexed=14 lint=19 end=25exit 0 REJECTED
+14:32:49 #105911 run b105911-067169a81d9b.3: 29s  Tphases=pr=0 refs=28 decide=29 lint=29 end=29exit 0 REJECTED
+without a comment
+14:32:49 #109619 run b109619-1bfc3b2333a0.3: 5s  Tphases=pr=0 refs=4 decide=4 lint=4 end=5exit 0 
+14:32:51 #109515 run b109515-50940ea223e9.3: 7s  Tphases=pr=0 refs=6 decide=7 lint=7 end=7exit 0 REJECTED
+without a comment
+14:32:52 #104502 run b104502-991a30edb84a.3: 32s  Tphases=pr=0 refs=13 decide=13 lintprep=18 indexed=19 lint=24 end=32exit 0 REJECTED
+14:32:57 #107065 run 46438625920.1: 35s  Tphases=pr=0 refs=23 decide=23 lintprep=26 indexed=26 lint=29 end=35exit 0 REJECTED
+14:32:58 #109517 run b109517-2093fa5f4e3c.3: 13s  Tphases=pr=0 refs=7 decide=8 lint=8 end=13exit 0 REJECTED
+14:33:00 row b109822-8fb0872c2b4c.3: batch verdict not on this runner yet, kept for a retry
+14:33:00 row b109826-4d3337d088e2.3: batch verdict not on this runner yet, kept for a retry
+14:33:01 row b109829-2109b1f6583e.3: batch verdict not on this runner yet, kept for a retry
+14:33:01 row b109832-d296c7fd1d07.3: batch verdict not on this runner yet, kept for a retry
+14:33:01 row b109834-81bf7a04a3de.3: batch verdict not on this runner yet, kept for a retry
+14:33:01 row b109838-6f7ecc2f255f.3: batch verdict not on this runner yet, kept for a retry
+14:33:03 #90609 run 46439342744.1: 19s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=8 lint=10 end=19exit 0 REJECTED
+14:33:09 row b109845-9f0093505273.3: batch verdict not on this runner yet, kept for a retry
+14:33:12 #157472 run 46439885650.1: 3s  Tphases=pr=0 end=3exit 0 
+14:33:12 #109823 run b109823-543afb218acf.3: 12s  Tphases=pr=0 end=12exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=12
+14:33:12 #109823 run b109823-543afb218acf.3: worker failed before a decision, retained for retry
+14:33:16 #96420 row b96420-a802f28a1627.3: batch verdict of 2026-11-29T14:32:57Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
+14:33:16 #96433 row b96433-0c3f97ac9bf3.3: batch verdict of 2026-11-29T14:27:39Z (run 46265615441) cannot be reloaded on this runner, left to the census for a new check
